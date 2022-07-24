@@ -1,0 +1,1 @@
+This page have been moved to : https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki
