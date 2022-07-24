@@ -74,3 +74,5 @@ https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Set
 # Raw files
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/master/Profile/Traders
+
+Wiki push test
